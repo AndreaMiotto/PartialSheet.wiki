@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="150" src="https://user-images.githubusercontent.com/11211914/80565360-98381980-8a33-11ea-8a66-e551eb0030a1.png">
+  <img width="300" src="https://user-images.githubusercontent.com/11211914/80855685-99ad5000-8c86-11ea-9d45-41bb96b338c2.png">
 </p>
 
 # PartialSheet
