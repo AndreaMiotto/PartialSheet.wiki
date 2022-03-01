@@ -18,7 +18,6 @@ iOS Version | iPad Version | Mac Version
 
 ## Features
 
-#### Availables
 - \[x] Slidable and dismissable with drag gesture
 - \[x] Variable height based on his content
 - \[x] Allow scrollable cntents
