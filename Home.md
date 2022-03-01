@@ -2,9 +2,6 @@
   <img width="300" src="https://user-images.githubusercontent.com/11211914/80855685-99ad5000-8c86-11ea-9d45-41bb96b338c2.png">
 </p>
 
-# Deprecated Wiki
-The version 3.0 has just been related. In the next days I'll provide an updated wiki, in the meanwhile, use the example projects as reference.
-
 # PartialSheet
 
 PartialSheet is a SwiftUI Package to use in your iOS applications that gives you the perfect starting point to build your own partial sheet.
